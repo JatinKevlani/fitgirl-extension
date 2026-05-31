@@ -1,1 +1,1 @@
-# fitgitl-extension
+# fitgirl-extension
