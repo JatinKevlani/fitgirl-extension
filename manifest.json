@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+
+  "name": "FitGirl Downloader",
+  "version": "1.0",
+
+  "permissions": [
+    "downloads",
+    "activeTab",
+    "scripting"
+  ],
+
+  "host_permissions": [
+    "https://paste.fitgirl-repacks.site/*",
+    "https://fuckingfast.co/*",
+    "https://dl.fuckingfast.co/*"
+  ],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
